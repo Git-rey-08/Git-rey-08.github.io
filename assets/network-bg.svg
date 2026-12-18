@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="1600" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#07182c"/><stop offset=".55" stop-color="#123a51"/><stop offset="1" stop-color="#061b30"/></linearGradient>
+    <linearGradient id="rack" x2="180" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#204d64"/><stop offset="1" stop-color="#081c30"/></linearGradient>
+    <linearGradient id="floor" y1="600" x2="0" y2="1000" gradientUnits="userSpaceOnUse"><stop stop-color="#36d7c4" stop-opacity="0"/><stop offset="1" stop-color="#36d7c4" stop-opacity=".18"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#42e4d1" stop-opacity=".24"/><stop offset="1" stop-color="#42e4d1" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" stroke="#8bd8e3" stroke-opacity=".06"/></pattern>
+    <pattern id="vents" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 2H4" stroke="#5b8a9a" stroke-opacity=".45" stroke-width="2"/></pattern>
+    <g id="unit"><rect width="162" height="54" rx="5" fill="#0b2438" stroke="#396176"/><rect x="12" y="12" width="100" height="30" rx="2" fill="url(#vents)"/><circle cx="133" cy="20" r="3" fill="#61ebcd"/><circle cx="146" cy="20" r="3" fill="#42a6c3"/><path d="M129 35H149" stroke="#4f8498" stroke-width="2"/></g>
+    <g id="cabinet"><path d="M180 0L215 20V592L180 575Z" fill="#061b2c" stroke="#2b596e"/><rect width="180" height="575" rx="9" fill="url(#rack)" stroke="#598799"/><path d="M12 20H168M12 552H168" stroke="#56b5b7" stroke-opacity=".7"/><use href="#unit" x="9" y="36"/><use href="#unit" x="9" y="102"/><use href="#unit" x="9" y="168"/><use href="#unit" x="9" y="234"/><use href="#unit" x="9" y="300"/><use href="#unit" x="9" y="366"/><use href="#unit" x="9" y="432"/><path d="M26 523H154" stroke="#38bfb3" stroke-width="3"/><circle cx="154" cy="17" r="3" fill="#64f4d7"/></g>
+    <g id="node"><circle r="14" fill="#123f51" stroke="#50cabf" stroke-opacity=".4"/><circle r="5" fill="#7af0d7"/><circle r="25" stroke="#50cabf" stroke-opacity=".13"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1600V1000H0z"/>
+  <path fill="url(#grid)" d="M0 0H1600V1000H0z"/>
+  <ellipse cx="1090" cy="410" rx="620" ry="500" fill="url(#glow)"/>
+  <path d="M0 680L1100 575L1600 680V1000H0Z" fill="url(#floor)"/>
+  <g stroke="#54b9bd" stroke-opacity=".13"><path d="M1100 575L80 1000M1100 575L470 1000M1100 575L850 1000M1100 575L1240 1000M1100 575L1600 920M0 775H1600M0 865H1600M0 975H1600"/></g>
+  <g opacity=".9"><use href="#cabinet" transform="translate(1325 190) scale(.85)"/><use href="#cabinet" transform="translate(1090 230) scale(.95)"/><use href="#cabinet" transform="translate(825 275) scale(1.05)"/></g>
+  <g stroke="#52cfc2" stroke-width="2" stroke-opacity=".45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-30 280H180L245 345H410L475 410H690L765 335H825M-20 760H135L215 680H380L460 600H630L710 680H825M100 0V120L185 205H365L450 290H620L700 210H1090M0 485H120L200 565H325L410 480H535"/>
+    <path d="M245 345V470M380 680V825L465 910H650M620 290V125L695 50H1000M135 760V910H40M535 480H650L725 555H825" stroke-opacity=".45"/>
+  </g>
+  <g><use href="#node" x="180" y="280"/><use href="#node" x="410" y="345"/><use href="#node" x="690" y="410"/><use href="#node" x="215" y="680"/><use href="#node" x="460" y="600"/><use href="#node" x="710" y="680"/><use href="#node" x="365" y="205"/><use href="#node" x="620" y="290"/><use href="#node" x="120" y="485"/><use href="#node" x="535" y="480"/><use href="#node" x="465" y="910"/></g>
+  <g stroke="#7bc6d5" stroke-opacity=".17"><circle cx="450" cy="470" r="185" stroke-dasharray="4 14"/><circle cx="450" cy="470" r="215" stroke-dasharray="80 25 3 25"/><path d="M450 235V260M450 680V705M215 470H240M660 470H685"/></g>
+</svg>
